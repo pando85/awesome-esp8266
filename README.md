@@ -31,6 +31,7 @@ Please read [CONTRIBUTING](./CONTRIBUTING.md) if you wish to add software.
 * [Air Pollution Meter](https://electronicsforu.com/electronics-projects/iot-enabled-air-pollution-meter) - Particulate matter(SDS011), Gas sensor(MQ135) and DHT11
 * [Geolocation](https://electronicsforu.com/electronics-projects/gps-geolocation-using-esp8266-projects) - Geolocate using nearby WiFi and Google API.
 * [HydroSafe](https://www.hackster.io/jonathan-xu/smart-home-electrical-distribution-for-floods-8021f8) - Cut off current for floods.
+* [STM32 Smart Water Quality Monitor](https://github.com/Thanksgiver233/stm32-smart-water-quality-monitor) - STM32F103 + ESP8266-01S four-parameter (temperature, turbidity, pH, TDS) water quality monitor with Keil firmware, EasyEDA PCB, BOM and bench data. MIT.
 
 ## Network
 
